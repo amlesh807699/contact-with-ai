@@ -1,0 +1,63 @@
+/* ==== Register Page Styling ==== */
+.register-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  color: #fff;
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  background: linear-gradient(45deg, #ff6f61, #ffcc70);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.register-form input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.register-form input::placeholder {
+  color: #ddd;
+}
+
+.register-form button {
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(45deg, #6dd5ed, #2193b0);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.register-form button:hover {
+  background: linear-gradient(45deg, #2193b0, #6dd5ed);
+}
+
+.message {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ffcc70;
+}

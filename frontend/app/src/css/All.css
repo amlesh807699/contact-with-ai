@@ -1,0 +1,72 @@
+/* Full page background */
+.all-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+/* Container for all contacts */
+.contacts-container {
+  width: 100%;
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Individual contact card */
+.contact-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* Contact fields */
+.contact-card p {
+  margin: 2px 0;
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+
+/* Contact icons for phone/email (optional) */
+.contact-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.contact-icons a {
+  color: #00e676;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.contact-icons a:hover {
+  color: #1de9b6;
+  transform: scale(1.2);
+}
+
+/* No contacts message */
+.no-contact {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-top: 50px;
+  opacity: 0.8;
+}

@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ==== Background Base ==== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364); /* dark blue gradient */
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+  color: #fff;
+}
+
+/* ==== Floating Shapes ==== */
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  animation: float 10s infinite ease-in-out;
+}
+
+.shape1 {
+  width: 150px;
+  height: 150px;
+  top: 10%;
+  left: 10%;
+  background: linear-gradient(135deg, #ff6f61, #ffcc70);
+}
+.shape2 {
+  width: 250px;
+  height: 250px;
+  bottom: 15%;
+  right: 10%;
+  background: linear-gradient(135deg, #6dd5ed, #2193b0);
+}
+.shape3 {
+  width: 120px;
+  height: 120px;
+  bottom: 30%;
+  left: 5%;
+  background: linear-gradient(135deg, #8e2de2, #4a00e0);
+}
+
+/* ==== Floating Animation ==== */
+@keyframes float {
+  0% { transform: translateY(0px) translateX(0px); }
+  50% { transform: translateY(-40px) translateX(20px); }
+  100% { transform: translateY(0px) translateX(0px); }
+}
+
+/* ==== Glass Effect for Cards / Sections ==== */
+.glass-box {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 25px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+  position: relative;
+}
